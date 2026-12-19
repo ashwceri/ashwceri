@@ -1,8 +1,4 @@
-### My Realm  
 - JavaScript / TypeScript
-- CSS ( LESS / Tailwind )
-### Want to Learn:
-- Zig
-- Go
+- CSS ( LESS / Tailwind / SASS )
 
 note that i don't use github professionally
